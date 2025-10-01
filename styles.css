@@ -1,0 +1,60 @@
+/* Custom styles for Task Manager */
+.task-item {
+    border-left: 4px solid #3B82F6;
+    transition: all 0.3s ease;
+}
+
+.task-item:hover {
+    transform: translateX(5px);
+}
+
+.task-item.low-priority {
+    border-left-color: #10B981; /* Green */
+}
+
+.task-item.medium-priority {
+    border-left-color: #F59E0B; /* Amber */
+}
+
+.task-item.high-priority {
+    border-left-color: #EF4444; /* Red */
+}
+
+.task-item.completed {
+    opacity: 0.7;
+}
+
+.task-item.completed .task-title {
+    text-decoration: line-through;
+}
+
+.priority-badge {
+    font-size: 0.75rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+}
+
+.priority-low {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #10B981;
+}
+
+.priority-medium {
+    background-color: rgba(245, 158, 11, 0.1);
+    color: #F59E0B;
+}
+
+.priority-high {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+}
+
+/* Animation for task insertion */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.task-item {
+    animation: fadeIn 0.3s ease forwards;
+}
